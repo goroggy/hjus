@@ -172,7 +172,7 @@ ADAT = (
     "szerzői jogi védelem alatt; a kinyert, származtatott adat CC BY 4.0 alatt szabadon "
     "felhasználható, forrásmegjelöléssel."
 )
-KAPCSOLAT = "Észrevétel, hiba, javaslat: goroggyorgy77@gmail.com"
+KAPCSOLAT = "Észrevétel, hiba, javaslat: gorog.gyorgy@semmelweis.hu"
 CIM = "Három kísérleti alkalmazás a magyar joganyagon"
 
 

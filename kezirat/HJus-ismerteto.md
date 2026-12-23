@@ -95,4 +95,4 @@ A legtöbbet érő visszajelzés nem az, hogy „szép” vagy „nem szép”, 
 
 **Adat.** Magyar Közlöny (2013.05.01.–2026) és a Bírósági Határozatok Gyűjteménye, nyilvánosan közzétett szövegekből, gépi feldolgozással. A jogszabály- és határozatszöveg nem áll szerzői jogi védelem alatt; a kinyert, származtatott adat CC BY 4.0 alatt szabadon felhasználható, forrásmegjelöléssel.
 
-**Kapcsolat.** Észrevétel, hiba, javaslat, különösen együttműködési: goroggyorgy77@gmail.com
+**Kapcsolat.** Észrevétel, hiba, javaslat, különösen együttműködési: gorog.gyorgy@semmelweis.hu
